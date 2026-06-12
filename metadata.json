@@ -1,0 +1,6 @@
+{
+  "name": "Resume Job Matcher",
+  "description": "Upload or use your resume to search, filter (secondment, freelance, permanent), and rate relevant job fits based on skills, distance from Almere, and career growth potential.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

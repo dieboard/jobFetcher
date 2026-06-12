@@ -1,0 +1,7 @@
+services:
+  app:
+    ports: !reset []
+    volumes: !reset []
+    security_opt: !reset []
+    network_mode: !reset 
+#    image: !reset

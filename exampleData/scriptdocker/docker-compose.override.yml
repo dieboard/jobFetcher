@@ -1,0 +1,14 @@
+services:
+  app:
+    dns:
+      - 192.168.1.200
+    container_name: sockpuppetbrowser
+    ports: !override
+      - 3077:3000 # ws://...:3000 browser endpoint
+      - 8077:8080 # Stats info
+    volumes: !override
+      - ../tmp:/tmp/.X11-unix
+      #- ../cert/brightdata_port_33335.crt:/usr/local/share/ca-certificates/ca.crt
+    environment:
+      - SCREEN_WIDTH=1536
+      - SCREEN_HEIGHT=864

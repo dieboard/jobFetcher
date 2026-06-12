@@ -1,0 +1,6 @@
+{
+  "name": "Vacature Scraper- & Analyst-Sandbox",
+  "description": "Een testbed en geavanceerde analysator om botpreventie op vacaturesites te testen, bypass-methoden te vergelijken en API-endpoints te ontdekken.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
